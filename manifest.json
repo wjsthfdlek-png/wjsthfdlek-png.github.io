@@ -1,0 +1,17 @@
+{
+  "name": "올인원",
+  "short_name": "올인원",
+  "lang": "ko",
+  "start_url": "./?go",
+  "scope": "./",
+  "display": "browser",
+  "background_color": "#ffffff",
+  "theme_color": "#ffffff",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    }
+  ]
+}
