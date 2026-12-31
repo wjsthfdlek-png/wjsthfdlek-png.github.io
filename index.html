@@ -15,35 +15,51 @@ else history.replaceState(null,'','?go');
 <link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png">
 <link rel="icon" type="image/png" sizes="192x192" href="icon-192.png">
 <link rel="manifest" href="manifest.json">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
 <style>
 *{box-sizing:border-box}
-body{margin:0;background:#fff;color:#191f28;font:16px/1.6 -apple-system,"Apple SD Gothic Neo","Malgun Gothic",sans-serif;word-break:keep-all}
-main{max-width:400px;margin:0 auto;padding:40px 24px}
-img{display:block;width:104px;height:104px;border:1px solid #e5e8eb;border-radius:24px}
-h1{font-size:26px;line-height:1.3;margin:20px 0 4px}
-p{margin:0 0 24px;color:#4e5968}
-h2{font-size:18px;margin:32px 0 8px}
-ol{margin:0;padding-left:22px}li{margin:6px 0}
-a{display:block;padding:15px;border-radius:12px;background:#1b64da;color:#fff;font-weight:700;text-align:center;text-decoration:none}
+[hidden]{display:none!important}
+body{margin:0;background:#fff;color:#191f28;font:17px/1.5 "Pretendard Variable",Pretendard,-apple-system,"Apple SD Gothic Neo","Malgun Gothic",sans-serif;letter-spacing:-.02em;word-break:keep-all}
+main{min-height:100vh;min-height:100dvh;max-width:420px;margin:0 auto;padding:44px 24px max(24px,env(safe-area-inset-bottom));display:flex;flex-direction:column}
+.id{display:flex;align-items:center;gap:16px;margin-bottom:36px}
+.id img{width:72px;height:72px;border:1px solid #dfe3e8;border-radius:17px;flex:none}
+.id b{display:block;font-size:22px;line-height:1.3}
+.id span{color:#4e5968;font-size:15px}
+h1{font-size:26px;line-height:1.35;letter-spacing:-.035em;margin:0 0 10px}
+.lead{margin:0;color:#4e5968}
+ol{list-style:none;margin:28px 0 0;padding:0;counter-reset:n}
+li{counter-increment:n;display:flex;align-items:center;gap:14px;min-height:68px;border-top:1px solid #e5e8eb;padding:12px 0}
+li:last-child{border-bottom:1px solid #e5e8eb}
+li:before{content:counter(n);flex:none;width:28px;height:28px;border-radius:50%;background:#e8f1fd;color:#1b64da;font-weight:700;font-size:15px;line-height:28px;text-align:center}
+li div{flex:1}
+li b{display:block;font-weight:700}
+li small{display:block;font-size:14px;color:#4e5968}
+li svg{flex:none;width:28px;height:28px;fill:none;stroke:#1b64da;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.go{margin-top:auto;padding-top:36px}
+a{display:block;padding:16px;border-radius:14px;font-weight:700;text-align:center;text-decoration:none}
+a.main{background:#1b64da;color:#fff}
+a.sub{background:#f2f4f6;color:#333d4b}
+a+a{margin-top:10px}
 a:focus-visible{outline:3px solid #191f28;outline-offset:2px}
-#kakao{margin-bottom:12px}[hidden]{display:none}
 </style>
 </head>
 <body>
 <main>
-<img src="icon-192.png" alt="공간사랑 로고">
-<h1>올인원</h1>
-<p>디자인그룹 공간사랑 직원용 앱입니다.</p>
-<a id="kakao" hidden>사파리나 크롬으로 열기</a>
-<a id="app">앱 열기</a>
-<h2>아이폰 홈 화면에 저장하기</h2>
-<ol><li>이 화면에서 공유 버튼(네모에 위쪽 화살표)을 누릅니다.</li><li>“홈 화면에 추가”를 누릅니다.</li><li>오른쪽 위 “추가”를 누릅니다.</li></ol>
-<h2>갤럭시 홈 화면에 저장하기</h2>
-<ol><li>크롬에서 오른쪽 위 점 세 개를 누릅니다.</li><li>“홈 화면에 추가”를 누릅니다.</li></ol>
+<div class="id"><img src="icon-192.png" alt=""><div><b>올인원</b><span>디자인그룹 공간사랑</span></div></div>
+<section id="kakao" hidden><h1>사파리나 크롬에서<br>열어 주세요</h1><p class="lead">카카오톡 안에서는 홈 화면에 저장할 수 없습니다.</p></section>
+<section id="iphone" hidden><h1>홈 화면에<br>저장해 주세요</h1><p class="lead">다음부터 로고만 누르면 앱이 열립니다.</p>
+<ol><li><div><b>공유 버튼 누르기</b><small>크롬은 주소창 옆에 있습니다</small></div><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 15V3M8 6.5 12 3l4 3.5M8 10H5.5v11h13V10H16"/></svg></li><li><div><b>홈 화면에 추가 누르기</b><small>안 보이면 목록을 아래로 내리세요</small></div><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="4" width="16" height="16" rx="4"/><path d="M12 8.5v7M8.5 12h7"/></svg></li><li><div><b>추가 누르기</b><small>오른쪽 위에 있습니다</small></div><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg></li></ol></section>
+<section id="android" hidden><h1>홈 화면에<br>저장해 주세요</h1><p class="lead">다음부터 로고만 누르면 앱이 열립니다.</p>
+<ol><li><div><b>메뉴 버튼 누르기</b><small>크롬 오른쪽 위에 있습니다</small></div><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v.01M12 12v.01M12 19v.01" stroke-width="3.4"/></svg></li><li><div><b>홈 화면에 추가 누르기</b></div><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="4" width="16" height="16" rx="4"/><path d="M12 8.5v7M8.5 12h7"/></svg></li><li><div><b>추가 누르기</b></div><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg></li></ol></section>
+<section id="pc"><h1>직원용 업무 앱입니다</h1><p class="lead">휴대폰에서 이 주소를 열면 홈 화면에 저장하는 방법이 나옵니다.</p></section>
+<div class="go"><a id="out" class="main" hidden>사파리나 크롬에서 열기</a><a id="app" class="main">앱 열기</a></div>
 </main>
 <script>
-document.getElementById('app').href=APP;
-if(/KAKAOTALK/i.test(navigator.userAgent)){var k=document.getElementById('kakao');k.hidden=false;k.href='kakaotalk://web/openExternal?url='+encodeURIComponent(location.origin+location.pathname)}
+var ua=navigator.userAgent,$=function(i){return document.getElementById(i)};
+var kind=/KAKAOTALK/i.test(ua)?'kakao':/iPhone|iPad|iPod/.test(ua)||/Macintosh/.test(ua)&&navigator.maxTouchPoints>1?'iphone':/Android/.test(ua)?'android':'pc';
+$('pc').hidden=true;$(kind).hidden=false;$('app').href=APP;
+if(kind!=='pc'){$('app').className='sub';$('app').textContent='저장하지 않고 앱 열기'}
+if(kind==='kakao'){$('out').hidden=false;$('out').href='kakaotalk://web/openExternal?url='+encodeURIComponent(location.origin+location.pathname)}
 </script>
 </body>
 </html>
